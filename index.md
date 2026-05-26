@@ -1,4 +1,4 @@
-Personvernerklæring for VM-feber
+Personvernerklæring for VM-feber/ English below
 
 Sist oppdatert: 26.05.2026
 
@@ -101,3 +101,49 @@ Kontakt:
 joakimfyllinglarsen@hotmail.no
 
 Du kan også kontakte oss dersom du ønsker hjelp med sletting av konto eller data.
+
+English//
+
+Privacy Policy for VM-feber
+
+Last updated: 26.05.2026
+
+VM-feber is a Norwegian social app for the FIFA World Cup. The app lets users follow the match schedule, predict match results, share photos from where they watch matches, view posts from other users, see fan activity on a map, and follow a points leaderboard.
+
+This privacy policy explains what information we collect, why we collect it, how it is used, and how you can contact us.
+
+Information we collect:
+- Email address
+- Username
+- Photos you choose to share in the app
+- Text/captions and comments you add
+- Approximate location, such as city or area
+- Match predictions
+- Points on the leaderboard
+- Likes, comments, reports and blocked users
+- Technical information needed for login, security and app operation
+
+How we use the information:
+We use this information to create and manage user accounts, allow login, show posts in the feed, display approximate fan activity on the map, show matches, save predictions, calculate points, display the leaderboard, enable likes/comments/reports/blocking, prevent abuse and operate the app securely.
+
+Location:
+VM-feber may ask for location access. Location is used to show approximately where users are watching matches. The app does not publicly display exact GPS location. Locations shown on the map are approximate/fuzzed to protect user privacy.
+
+Photos and user content:
+Photos, captions and comments shared in the app may be visible to other users in the feed, on profile pages and on the map if location is shared.
+
+Predictions and leaderboard:
+VM-feber includes a social prediction game where users can predict match results and earn points. There is no real-money betting, gambling, staking or cash prize.
+
+Data storage:
+Data is stored using Supabase, which is used for authentication, database and image storage.
+
+Data sharing:
+We do not sell personal data. Data may be processed by technical service providers necessary to operate the app, such as Supabase.
+
+Account deletion:
+Users can delete their account directly in the app under: My Account → Delete Account. When an account is deleted, the user profile, posts, predictions, likes and related data are removed as far as technically possible.
+
+Support / Contact:
+For questions, support, account deletion help or privacy requests, contact:
+joakimfyllinglarsen@hotmail.no
